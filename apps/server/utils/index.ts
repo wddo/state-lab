@@ -1,11 +1,8 @@
+import { TodoData } from "@repo/api/todo/todoAPI.js";
 import { Redis } from "@upstash/redis";
-import { TodoData } from "@repo/api/todo/todoAPI";
 
 // Redis 인스턴스
-export const redis = new Redis({
-  url: process.env.UPSTASH_REDIS_REST_URL!,
-  token: process.env.UPSTASH_REDIS_REST_TOKEN!,
-});
+export const redis = Redis.fromEnv();
 
 // 공통 헤더 설정
 export const corsHeaders = {
