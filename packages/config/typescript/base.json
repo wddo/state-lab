@@ -1,13 +1,12 @@
 {
   "compilerOptions": {
-    "baseUrl": "../../../",
     "paths": {
-      "@repo/ui/*": ["packages/ui/src/*"],
-      "@repo/config/*": ["packages/config/*"],
-      "@repo/store/*": ["packages/store/*"],
-      "@repo/data/*": ["packages/data/*"],
-      "@repo/api/*": ["packages/api/*"],
-      "@repo/hooks/*": ["packages/hooks/*"]
+      "@repo/ui/*": ["../../ui/src/*"],
+      "@repo/config/*": ["../../config/*"],
+      "@repo/store/*": ["../../store/*"],
+      "@repo/data/*": ["../../data/*"],
+      "@repo/api/*": ["../../api/*"],
+      "@repo/hooks/*": ["../../hooks/*"]
     },
     "target": "ESNext",
     "module": "ESNext",
