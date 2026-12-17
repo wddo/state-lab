@@ -1,10 +1,10 @@
+import { TodoData } from "@repo/api/todo/todoAPI.js";
 import {
   errorResponse,
   findTodoIndexById,
   jsonResponse,
   redis,
 } from "../../utils/index.js";
-import { TodoData } from "@repo/api/todo/todoAPI";
 
 const TODO_QUERY_KEY = "todos";
 
